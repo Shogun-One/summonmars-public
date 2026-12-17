@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D Pinball — Past to Future | Summon Mars</title>
+<meta name="description" content="Coming soon from Summon Mars. Preview Dragon’s Keep, Boombox Boulevard and Orbital Foundry in 3D Pinball — Past to Future.">
+<meta property="og:image" content="https://summonmars.com/pinball/boombox_boulevard.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3CradialGradient id='a' cx='.35' cy='.25' r='.8'%3E%3Cstop stop-color='white'/%3E%3Cstop offset='.6' stop-color='%236996cb'/%3E%3Cstop offset='1' stop-color='%23321c58'/%3E%3C/radialGradient%3E%3Ccircle cx='16' cy='16' r='15' fill='url(%23a)'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}
+body{margin:auto;width:min(1100px,90%);background:radial-gradient(ellipse at 77% 47%,#411051,transparent 52%),#080615;color:white;font:17px/1.5 system-ui;min-height:100vh}
+header,main{display:flex;align-items:center;justify-content:space-between}
+header{padding:24px 0;border-bottom:1px solid #ffffff30;font-size:14px}
+a{color:white;text-decoration:none}a:hover{text-decoration:underline}strong{letter-spacing:.15em}
+main{min-height:calc(100svh - 80px);padding:32px 0;gap:4vw}
+section{flex:1}
+small,h2{font:bold 14px monospace;letter-spacing:.16em;text-transform:uppercase;color:#64faff}
+h1{font:1000 italic clamp(42px,7vw,94px)/1 system-ui;letter-spacing:-.075em;margin:24px 0;text-transform:uppercase;text-shadow:0 5px #992177}
+h1 span{display:block;color:#ff53a0;font-size:.54em;letter-spacing:-.035em;text-shadow:none;margin-top:10px}
+p{color:#dfd9ed;max-width:44ch}
+h2{margin-top:38px}
+button{cursor:pointer;background:#141027;border:1px solid #463860;border-radius:10px;color:white;padding:13px 16px;width:100%;text-align:left;font:700 16px system-ui;margin:4px 0}
+button b{color:#ff69ac;margin-right:18px;font:14px monospace}
+button[aria-pressed=true],button:hover{border-color:#ff53a0;background:#401233;box-shadow:0 0 16px #ff338833}
+figure{margin:0;width:43%;text-align:center}
+img{display:block;width:min(100%,39vh);height:auto;margin:auto;border-radius:18px;box-shadow:0 0 52px #d82aff40;border:1px solid #96449f}
+figcaption{margin:14px auto 0;font-size:15px;max-width:38ch;color:#efe3ff}
+@media(max-width:720px){main{display:block;padding-top:24px}header{font-size:12px}h1{font-size:14vw;margin:14px 0}h2{margin-top:20px}figure{width:100%;margin-top:20px}button{padding:10px}p{font-size:16px}}
+</style></head>
+<body><header><a href="/"><strong>SUMMON MARS</strong></a><a href="/#games">← All games</a></header>
+<main><section><small>Coming soon</small>
+<h1>3D Pinball<span>Past to Future</span></h1>
+<p>Send a steel ball through three eras, from a dragon’s lair to a neon dance floor and out to Saturn’s rings.</p>
+<h2>Preview a table</h2>
+<button aria-pressed="false" data-image="dragons_keep.webp"><b>01</b>Dragon’s Keep</button>
+<button aria-pressed="true" data-image="boombox_boulevard.webp"><b>02</b>Boombox Boulevard</button>
+<button aria-pressed="false" data-image="playfield.webp"><b>03</b>Orbital Foundry</button>
+</section>
+<figure aria-live="polite"><img width="640" height="1138" src="boombox_boulevard.webp" alt="Boombox Boulevard pinball table"><figcaption>Light up STEREO, then hit the cassette before your 12 seconds run out.</figcaption></figure></main>
+<script>
+const captions=["Aim for the dragon’s mouth and watch for the ball to come flying back.","Light up STEREO, then hit the cassette before your 12 seconds run out.","Shoot for the wire ramp and ride the rail around Saturn."];
+const buttons=document.querySelectorAll('button'), image=document.querySelector('img');
+buttons.forEach((button,i)=>button.onclick=()=>{
+ buttons.forEach(b=>b.setAttribute('aria-pressed',b===button));
+ image.src=button.dataset.image;
+ image.alt=button.lastChild.textContent+' pinball table';
+ document.querySelector('figcaption').textContent=captions[i];
+});
+</script></body></html>
