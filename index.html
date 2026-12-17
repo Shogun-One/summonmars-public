@@ -1372,8 +1372,12 @@
     }
 
     /* Give wrapped game cards room for their neon glow. */
+    #games .pinball-preview {position:relative;display:block;height:220px;width:100%}
+    #games .pinball-preview img {height:100%;width:100%;object-fit:contain}
+    .pinball-preview span {position:absolute;bottom:5px;left:50%;transform:translateX(-50%) rotate(-4deg);white-space:nowrap;background:#ff408b;color:#160522;padding:6px 12px;font:bold 14px system-ui;text-transform:uppercase;letter-spacing:1px}
     #games .merch-grid {
-      column-gap: 2px;
+      flex-wrap:wrap;
+      column-gap: 24px;
       row-gap: 3rem;
     }
     #games .tmnt-showcase {
@@ -1589,6 +1593,13 @@
       <a class="merch-button" href="https://oceanofaliens.summonmars.com">EXPLORE OCEAN OF ALIENS</a>
       <div class="merch-title">Ocean of Aliens - Beta</div>
       <p>Game news and release updates.</p>
+    </div>
+
+    <div class="merch-card game-showcase">
+      <a href="/3dpinball/" class="pinball-preview"><img src="/3dpinball/boombox_boulevard.webp" alt="Preview the Boombox Boulevard pinball table"><span>Coming Soon</span></a>
+      <a class="merch-button" href="/3dpinball/">Explore 3D Pinball</a>
+      <div class="merch-title">3D Pinball</div>
+      <p>Past to Future. Three eras, three tables.</p>
     </div>
 
     <div class="merch-card tmnt-showcase">
