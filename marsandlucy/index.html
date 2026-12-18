@@ -15,15 +15,24 @@ dialog img{height:72dvh;object-fit:contain;touch-action:pan-y pinch-zoom}
 .controls{display:flex;align-items:center;justify-content:space-between;text-align:center;gap:12px;margin-top:12px;font-size:15px}
 #dogs dialog button{flex:none;width:44px;height:44px;border-radius:50%}.close{position:absolute;right:4px;top:4px}
 @media(max-width:700px){.photos{grid-template-columns:1fr 1fr;grid-auto-rows:50vw;gap:9px}.photos button:first-child{grid-row:auto;grid-column:span 2}.photos button:first-child img{object-position:center 32%}}
+.shots{min-width:0}.shots img{height:auto;aspect-ratio:844/390}.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:10px}.strip button{background:none;border:0;padding:3px;border-radius:10px;cursor:pointer}.strip img{border-radius:7px}.strip [aria-pressed=true]{outline:3px solid #a45812}
 </style></head>
 <body><main>
 <nav><a href="./">Mars &amp; Lucy</a><a href="#games">Games</a><a href="#dogs">Meet the dogs</a></nav>
 <img src="./backyard.webp" alt="Mars and Lucy bounding across a sunny backyard">
-<section id="games"><h1>Games</h1><p>Pick an adventure and play together.</p>
-<article><img src="./play.webp" alt="The Backyard game with two thumbsticks, ten bones and a tennis ball">
-<div><strong>PRIVATE PLAYTEST</strong><h3>The Backyard</h3><p>Steer Mars with your left thumb and Lucy with your right. Can you find all ten bones before that tennis ball distracts you?</p>
+<section id="games"><h1>Games</h1><p>One player controls both dogs at once.</p>
+<article><div class="shots"><img id="stagePreview" src="./stage-2.webp" alt="Two bridges and pressure plates at Twin Falls"><div class="strip" role="group" aria-label="Gameplay previews"><button aria-pressed="false"><img src="./stage-0.webp" alt="Mars and Lucy learning the controls in the backyard"></button><button aria-pressed="false"><img src="./stage-1.webp" alt="Lucy and Mars at the crate and gated hedges"></button><button aria-pressed="true"><img src="./stage-2.webp" alt="Two bridges and pressure plates at Twin Falls"></button><button aria-pressed="false"><img src="./stage-3.webp" alt="Lucy’s low tunnel and the boulder Mars can push"></button></div></div>
+<script>
+const preview=document.querySelector('#stagePreview'),choices=document.querySelectorAll('.strip button')
+for(const button of choices)button.onclick=()=>{
+ for(const item of choices)item.setAttribute('aria-pressed',item===button)
+ preview.src=button.firstChild.src
+ preview.alt=button.firstChild.alt
+}
+</script>
+<div><strong>PRIVATE PLAYTEST</strong><h3>The Backyard</h3><p>Steer Mars with your left thumb and Lucy with your right. Lucy can slip through gaps too small for Mars. Mars can roll boulders Lucy can’t budge. Open gates, cross the bridges at Twin Falls and guide each dog to the right house.</p>
 <a class="play" href="https://marsandlucy.summonmars-com.workers.dev/">▶ &nbsp; Play The Backyard</a><small>Google sign-in required · Approved tester only</small></div></article>
-<details><summary>How to play</summary><p>Turn your phone sideways and use both sticks at once. Tap Controls to adjust their size and position. With a gamepad, use the bumpers to jump and the triggers to sprint. On a keyboard, use WASD and the arrow keys.</p></details></section>
+<details><summary>How to play</summary><p>Turn your phone sideways. Push a stick to the edge to run. In the jump lesson, lift your thumb and quickly touch the stick again while steering. Tap Controls to adjust their size and position. With a gamepad, use the bumpers to jump and the triggers to sprint. On a keyboard, use WASD and the arrow keys.</p><p>Each stage hides 10 bones. Every 30 you collect earns 1,000 points. Your first hint each day is free, then hints cost 3 bones each. Spending bones keeps your score intact.</p><p>Progress saves on this device when each dog gets home. Choose Continue Game to pick up where you left off.</p></details></section>
 <section id="dogs"><h2>Meet Mars &amp; Lucy</h2><p>Two real dogs star in these games. Mars is the big gray pit bull with a white chest. Lucy is the little white terrier with a pink collar and four black spots on her left thigh.</p><p>In The Backyard, look for Mars in the blue ring and Lucy in the pink one.</p>
 <div class="photos">
 <button><img loading="lazy" src="gallery/9779.webp" alt="Mars grinning in the autumn sun"></button>
