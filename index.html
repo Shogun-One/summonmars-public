@@ -1359,16 +1359,19 @@
     }
 
     #games .verbia-screenshot {
+      position: relative;
       height: 220px;
-      width: 100%;
+      aspect-ratio: 1080 / 1731;
       overflow: hidden;
     }
     #games .game-showcase img.verbia-gameplay {
+      position: absolute;
       width: 100%;
       max-width: none;
-      height: 244px;
-      object-fit: contain;
-      transform: translateY(-8px);
+      height: 110.91855%;
+      top: -3.63952%;
+      left: 0;
+      object-fit: fill;
     }
 
     /* Give wrapped game cards room for their neon glow. */
@@ -1586,7 +1589,7 @@
   <div class="merch-grid">
 
     <div class="merch-card game-showcase">
-      <div class="verbia-screenshot"><img src="https://verbia.summonmars.com/images/verbia/marketing/gameplay.png" class="verbia-gameplay" alt="Actual Verbia gameplay showing word constellation puzzles" /></div>
+      <div class="verbia-screenshot"><img src="/verbia/gameplay.png" class="verbia-gameplay" alt="Actual Verbia gameplay showing word constellation puzzles" /></div>
       <a class="merch-button" href="/verbia/">Explore Verbia</a>
       <div class="merch-title">Verbia</div>
       <p>Now available worldwide. Trace letters, find words and build your cosmic crew.</p>

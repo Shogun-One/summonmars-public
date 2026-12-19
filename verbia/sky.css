@@ -42,3 +42,11 @@ figure details{font-size:14px;text-align:center;border:0}figure summary{color:#9
 .store-qr{display:none;border-radius:9px;image-rendering:pixelated;background:white;box-sizing:content-box}
 @media(min-width:960px){.store-qr{display:block}.stores>div:first-child img{padding:12px}}
 @media(max-width:460px){.stores{gap:8px}.stores>div{flex:1}.stores .cta{width:100%;min-width:125px;font-size:14px;padding:12px 6px;gap:5px}}
+
+/* The game occupies rows 63–1793 of each 1080×1920 Android capture. */
+.app-screen{display:block;position:relative;width:100%;aspect-ratio:1080/1731;overflow:hidden;padding:0;border:0;background:#071113;border-radius:20px;box-shadow:0 0 0 4px #071113,0 0 0 5px #e5bf76aa,0 18px 65px #0009;cursor:zoom-in}
+.app-screen img{position:absolute;left:0;top:-3.63952%;width:100%;height:110.91855%;border-radius:0;box-shadow:none}
+.shot-view{padding:0;border:0;background:transparent;max-width:none;max-height:none}
+.shot-view::backdrop{background:#020b10f5}
+.shot-view .app-screen{width:min(100vw,62.3917dvh,1080px);border-radius:0;box-shadow:none;cursor:zoom-out}
+.shot-view .app-screen:focus-visible{outline-offset:-3px}
