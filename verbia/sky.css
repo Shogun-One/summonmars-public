@@ -40,5 +40,5 @@ figure details{font-size:14px;text-align:center;border:0}figure summary{color:#9
 .stores>div{display:flex;align-items:center;flex-direction:column;justify-content:space-between;gap:12px}
 .stores .cta{margin:0;justify-content:center;min-width:160px;padding:10px 16px;gap:10px;font-size:16px}
 .store-qr{display:none;border-radius:9px;image-rendering:pixelated;background:white;box-sizing:content-box}
-@media(min-width:960px) and (pointer:fine){.store-qr{display:block}.stores>div:first-child img{padding:12px}}
+@media(min-width:960px){.store-qr{display:block}.stores>div:first-child img{padding:12px}}
 @media(max-width:460px){.stores{gap:8px}.stores>div{flex:1}.stores .cta{width:100%;min-width:125px;font-size:14px;padding:12px 6px;gap:5px}}
