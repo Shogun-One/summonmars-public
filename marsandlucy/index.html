@@ -45,9 +45,14 @@ h2{font-size:clamp(36px,4vw,50px)}
 #book-view .close{right:-12px;top:-14px}
 #book-view img{width:100%;height:auto;aspect-ratio:714/924;border-radius:5px}
 #book-view.back::after{content:"";position:absolute;right:5.5%;bottom:3.5%;width:25%;height:5.8%;background:repeating-linear-gradient(90deg,#111 0 1%,white 1% 2%,#111 2% 4%,white 4% 6%,#111 6% 6.7%,white 6.7% 8%,#111 8% 11%,white 11% 12%,#111 12% 13%,white 13% 16%,#111 16% 17%,white 17% 18%);border:solid white;border-width:clamp(3px,.7vw,8px);box-sizing:border-box}
+nav .merch-label{white-space:nowrap}
+nav .merch-label small{color:#ffdc76;font-size:.82em}
+@media(max-width:925px){nav a:first-child{width:100%}}
+@media(max-width:660px){nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 6px}nav a:first-child,nav a:last-child{grid-column:1/-1}}
+@media(max-width:340px){nav{font-size:12px}}
 </style></head>
 <body><main>
-<nav><a href="./">Mars &amp; Lucy</a><a href="#games">Games</a><a href="#tv">Mars &amp; Lucy TV</a><a href="#books">Coloring Books</a><a href="#dogs">Meet the dogs</a></nav>
+<nav><a href="./">Mars &amp; Lucy</a><a href="#games">Games</a><a href="#tv">Mars &amp; Lucy TV</a><a href="#books">Coloring Books</a><span class="merch-label">Merch <small>(coming soon)</small></span><a href="#dogs">Meet the dogs</a></nav>
 <img src="./backyard.webp" alt="Mars and Lucy bounding across a sunny backyard">
 <section id="games"><h1>Games</h1><p>One player controls both dogs at once.</p>
 <article><div class="shots"><img id="stagePreview" src="./stage-2.webp" alt="Two bridges and pressure plates at Twin Falls"><div class="strip" role="group" aria-label="Gameplay previews"><button aria-pressed="false"><img src="./stage-0.webp" alt="Mars and Lucy learning the controls in the backyard"></button><button aria-pressed="false"><img src="./stage-1.webp" alt="Lucy and Mars at the crate and gated hedges"></button><button aria-pressed="true"><img src="./stage-2.webp" alt="Two bridges and pressure plates at Twin Falls"></button><button aria-pressed="false"><img src="./stage-3.webp" alt="Lucy’s low tunnel and the boulder Mars can push"></button></div></div>
