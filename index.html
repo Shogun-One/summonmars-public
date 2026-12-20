@@ -1061,31 +1061,6 @@
       box-shadow: 0 0 16px rgba(255,253,154,0.35);
     }
 
-    .about-wrap {
-      display: flex;
-      flex-direction: column;
-      gap: 1.5rem;
-      align-items: center;
-      text-align: center;
-    }
-
-    .about-images {
-      display: flex;
-      flex-direction: row;
-      gap: 1.25rem;
-      align-items: flex-end;
-      justify-content: center;
-    }
-
-    .about-photo {
-      height: 174px;
-      width: auto;
-      border-radius: 14px;
-      box-shadow: 0 0 40px rgba(0, 0, 0, 0.8);
-      object-fit: contain;
-      display: block;
-    }
-
     footer {
       text-align: center;
       padding: 3rem 1rem;
@@ -1107,10 +1082,6 @@
       .logo {
         font-size: 2.8rem;
         letter-spacing: 0.15em;
-      }
-
-      .about-photo {
-        height: 150px;
       }
 
       /* MOBILE FIX: CENTER GRID ITEMS */
@@ -1412,10 +1383,6 @@
       filter: drop-shadow(0 0 18px rgba(124, 255, 95, 0.35))
               drop-shadow(0 0 34px rgba(0, 255, 136, 0.22));
     }
-  @media (max-width: 860px) {
-      #about .about-images { width: 100%; gap: 3%; align-items: center; }
-      #about .about-photo { width: 31%; height: auto; max-height: 174px; object-fit: contain; }
-    }
   </style>
 
   
@@ -1435,7 +1402,7 @@
       <a href="#music">Music</a>
       <a href="#videos">Videos</a>
       <a href="#merch">Merch</a>
-      <a href="#about">About</a>
+      <a href="/about/">About</a>
     </nav>
 
     <div class="hero-center">
@@ -1677,29 +1644,6 @@
           </a>
         </div>
 
-        </div>
-      </div>
-    </section>
-
-    <section id="about">
-      <h2>About The Projects</h2>
-      <div class="about-wrap">
-
-        <p>
-          <strong>Human imagination. Technology in service of creativity.</strong><br>
-          Summon Mars is an independent creative studio where every experience begins with a human vision.
-        </p>
-        <p>
-          Some songs take you right back to a place you haven’t been in years.
-          Some videos make you think of exactly one person to send them to.
-          And some of the best conversations happen between rounds of a game.
-          Those are the moments we make music, videos, and games for.
-        </p>
-
-         <div class="about-images">
-          <img src="images/main/mydogmars.jpg" alt="My dog Mars" class="about-photo" />
-          <img src="images/main/cancerconstellation.png" alt="Cancer constellation" class="about-photo" />
-          <img src="images/main/url-logo.png" alt="" class="about-photo" />
         </div>
       </div>
     </section>
