@@ -28,10 +28,6 @@ dialog img{height:72dvh;object-fit:contain;touch-action:pan-y pinch-zoom}
 #books article{grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(24px,5vw,64px);padding:clamp(20px,4vw,44px)}
 #books .cover{width:min(100%,340px);margin:auto;border-radius:5px;box-shadow:0 10px 22px #39250040}
 #books h3{font-size:clamp(29px,3.3vw,44px)}
-.book-pages{display:flex;gap:3%;margin:20px 0}
-.book-pages a{width:31.33%;box-shadow:0 3px 9px #39250020;border-radius:6px}
-.book-pages img{border-radius:6px}
-.book-pages a:hover{outline:3px solid #ce751e}
 #books .soon{margin:22px auto 0;text-align:center;color:#ffdc76;font-weight:700}
 @media(max-width:760px){#books article{grid-template-columns:1fr}#books .cover{max-width:245px}nav a:first-child{width:100%}nav{row-gap:10px}}
 @media(max-width:470px){nav{display:grid;grid-template-columns:1fr 1fr}nav a:first-child{grid-column:span 2}}
@@ -72,13 +68,8 @@ for(const button of choices)button.onclick=()=>{
 <div>
 <strong>LUCID IMAGE STUDIO</strong>
 <h3>Mars &amp; Lucy – A Dog’s Life</h3>
-<p>What color is Mars’s motorcycle? How about Lucy’s rocket? Pick your crayons and follow the dogs through 20 adventures, from pizza night to a trip to the moon.</p>
-<div class="book-pages" aria-label="Sample coloring pages">
-<a href="books/scene11.webp"><img loading="lazy" src="books/scene11.webp" alt="Pizza Night with Lucy"></a>
-<a href="books/scene35.webp"><img loading="lazy" src="books/scene35.webp" alt="Mars riding a motorcycle in Coastal Cruise"></a>
-<a href="books/scene41.webp"><img loading="lazy" src="books/scene41.webp" alt="Lucy to the Moon"></a>
-</div>
-<small>Select a page to see it up close.</small>
+<p>Mars and Lucy’s first coloring book is here. Grab your favorite colors and join the dogs on their adventures.</p>
+<a class="play" href="books/cover.webp">View front cover</a>
 </div>
 </article>
 <p class="soon">More coloring books coming soon.</p>
